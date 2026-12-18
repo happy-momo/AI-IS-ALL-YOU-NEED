@@ -1,0 +1,7 @@
+# 临时与构建产物
+_build_home.py
+_*.png
+_*.html.bak
+*.log
+.DS_Store
+Thumbs.db
