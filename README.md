@@ -4,7 +4,7 @@
 
 **46 页 · 约 67 分钟 · 6 组数学推导 · 3 个应用场景**
 
-[在线学习](https://happy-momo.github.io/AI-IS-ALL-YOU-NEED/) · [直接打开演示稿](https://happy-momo.github.io/AI-IS-ALL-YOU-NEED/slides.html) · [参与贡献](CONTRIBUTING.md)
+[在线学习](index.html) · [直接打开演示稿](slides.html) · [参与贡献](CONTRIBUTING.md)
 
 如果课程对你有帮助，欢迎在 GitHub 上[给项目一个 ⭐ Star](https://github.com/happy-momo/AI-IS-ALL-YOU-NEED)，或通过 [Issue](https://github.com/happy-momo/AI-IS-ALL-YOU-NEED/issues) 分享建议。
 
@@ -33,7 +33,7 @@
 
 ## 在线学习与演示控制
 
-打开[课程首页](https://happy-momo.github.io/AI-IS-ALL-YOU-NEED/)，可浏览完整目录并跳转到任意一页；也可以直接[打开演示稿](slides.html)。
+打开[课程首页](index.html)，可浏览完整目录并跳转到任意一页；也可以直接[打开演示稿](slides.html)。
 
 - **翻页：** `←` / `→`、空格、鼠标滚轮或触屏左右滑动
 - **总览：** `Esc`
