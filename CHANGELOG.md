@@ -1,17 +1,10 @@
 # Changelog
 
-All notable changes to this project will be documented in this file.
+Notable project changes are recorded here.
 
-## [Unreleased]
+## Unreleased
 
-### ✨ Features
-- *Future features will be listed here.*
-
-### 🐛 Bug Fixes
-- *Future bug fixes will be listed here.*
-
-### 📚 Documentation
-- *Future documentation improvements will be listed here.*
-
-### 🚀 Enhancements
-- *Future performance or structural enhancements will be listed here.*
+### Documentation
+- Reworked the README to describe the actual course content, learning outcomes, setup, and contribution path.
+- Added search and social-sharing metadata to the course homepage.
+- Clarified contribution expectations and low-friction ways to report corrections.

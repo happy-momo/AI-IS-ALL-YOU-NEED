@@ -1,90 +1,76 @@
-# AI-IS-ALL-YOU-NEED: 顶级 LLM/Agent 深度学习实战教程 - 顶级开源教学项目
+# 从 Transformer 到 AI Agent：LLM 交互式课程
 
-**一站式学习 LLM 演进的终极课程**
+一门从 **Transformer、BERT、GPT** 讲到 **LLM、AI Agent、Skill 与 MCP** 的中文交互式课程。课程用一条技术演进链串起关键概念，并通过数学推导解释重要设计动机，最后用知识库问答、工业运维和研发助手三个应用场景收束。
 
-本课程是一条完整的技术演化链，从 2017 年的注意力机制出发，系统性地覆盖了 BERT、GPT、大语言模型（LLM）、AI Agent、Skill 与 MCP 标准，最终落地于三个真实工业系统。我们不仅讲解概念，更深入剖析了背后的数学动机和工程实践。
+**46 页 · 约 67 分钟 · 6 组数学推导 · 3 个应用场景**
 
-**📚 核心关键词 (Keywords):**
-`LLM`, `Transformer`, `AI Agent`, `Deep Learning`, `NLP`, `BERT`, `GPT`, `Chain-of-Thought (CoT)`, `DPO`, `Skill`, `MCP`, `Generative AI`, `Prompt Engineering`, `RAG`, `Vector Database`, `Fine-Tuning`
+[在线学习](https://happy-momo.github.io/AI-IS-ALL-YOU-NEED/) · [直接打开演示稿](https://happy-momo.github.io/AI-IS-ALL-YOU-NEED/slides.html) · [参与贡献](CONTRIBUTING.md)
 
-**🔗 在线地址:**
-[https://happy-momo.github.io/AI-IS-ALL-YOU-NEED/](https://happy-momo.github.io/AI-IS-ALL-YOU-NEED/)
+如果课程对你有帮助，欢迎在 GitHub 上[给项目一个 ⭐ Star](https://github.com/happy-momo/AI-IS-ALL-YOU-NEED)，或通过 [Issue](https://github.com/happy-momo/AI-IS-ALL-YOU-NEED/issues) 分享建议。
 
----
+## 你将学到什么
 
-## 💡 学习路径选择器 (Choose Your Path)
+- 理解自注意力与 Transformer 的基本机制，以及它们如何缓解 RNN 的顺序处理限制。
+- 比较 BERT 编码器路线与 GPT 自回归生成路线，理解预训练目标和规模化训练。
+- 理解指令微调、偏好对齐、DPO 与思维链在模型能力演进中的作用。
+- 拆解 Agent 的工具调用与执行循环，并区分 Prompt、Skill 和 MCP 的职责。
+- 用 RAG、检索质量和来源引用分析知识库问答，并把相关思路迁移到其他应用场景。
 
-无论您是 AI 新手、资深工程师还是研究人员，本课程都能为您提供定制化的学习体验：
+建议具备基本机器学习概念；数学推导页会涉及向量、概率和求和。没有相关背景也可以先按主线学习，遇到推导时再深入。
 
-*   **🌱 新手入门 (Beginner):** 从 **幕 01** 开始，理解 RNN 的局限性，掌握注意力机制（Attention）如何革新 NLP。
-*   **🛠️ 工程师进阶 (Intermediate):** 重点学习 **幕 02** 和 **幕 03**，掌握 Encoder/Decoder 架构、模型规模配比（Chinchilla/6ND）和思维链（CoT）的工程应用。
-*   **🔬 研究者深入 (Advanced):** 聚焦 **幕 04** 和 **幕 05**，深入 Agent 的工具调用机制、Skill 的沉淀标准，以及 DPO 等高级对齐算法的数学推导。
+## 课程目录
 
----
+| 幕 | 主题 | 主要内容 |
+|---|---|---|
+| 01 起点 | 注意力如何诞生 | RNN、Self-Attention、Transformer、RoPE 与残差 |
+| 02 分野 | 编码器与解码器 | BERT、GPT 与预训练目标 |
+| 03 跃迁 | 规模与推理 | 规模配比、SFT、偏好对齐、DPO 与思维链 |
+| 04 Agent | 让模型行动 | 工具调用、执行循环、记忆与落地步骤 |
+| 05 标准 | Skill 与 MCP | Skill 结构、MCP 架构、生命周期与安全边界 |
+| 06 落地 | 三个应用场景 | 知识库问答、工业运维助手、研发助手 |
 
-## 📖 课程结构 (The Six Acts)
+课程包含六组数学动机推导：注意力缩放、RoPE 相对位置、残差梯度、自回归目标与最大似然、规模配比的算力估算，以及 DPO 的推导。
 
-全课分六幕，它们不是并列的知识点，而是一条因果链：
+## 在线学习与演示控制
 
-| 幕 | 主题 | 回答的问题 | 适合人群 |
-|---|---|---|---|
-| 01 | 起点 · 注意力如何诞生 | RNN 的顺序困境是什么，注意力怎么绕开它，为什么除以 $\sqrt{d_k}$ | 新手 |
-| 02 | 分野 · 编码器与解码器 | 同一块 Transformer 积木，为什么能长出 BERT 和 GPT 两条路 | 新手/中级 |
-| 03 | 跃迁 · 规模与推理 | 参数和数据怎样配比，对齐与思维链是怎么加上去的 | 中级 |
-| 04 | Agent · 让模型行动 | 模型加工具加循环如何变成 Agent，工具调用与安全边界怎么做 | 中级/高级 |
-| 05 | 标准 · Skill 与 MCP | 方法怎样沉淀成 Skill，连接怎样交给 MCP 标准化 | 高级/研究者 |
-| 06 | 落地 · 三个真实系统 | 知识库问答、工业运维、研发助手，同一套内核如何各就各位 | 所有 |
+打开[课程首页](https://happy-momo.github.io/AI-IS-ALL-YOU-NEED/)，可浏览完整目录并跳转到任意一页；也可以直接[打开演示稿](slides.html)。
 
-**🔬 数学动机专区:** 课程中包含六页专门讲解数学动机，包括注意力缩放的方差分析、旋转位置编码的相对位置恒等式、残差的梯度恒等直通、自回归目标的交叉熵与最大似然、规模配比的 6ND 算力账、DPO 在 KL 约束下的闭式解。
+- **翻页：** `←` / `→`、空格、鼠标滚轮或触屏左右滑动
+- **总览：** `Esc`
+- **低功耗静态模式：** `B`
+- **演讲者模式：** `P`，显示当前页、下一页、逐页讲稿和计时器
+- **深链：** `slides.html?slide=19` 打开第 19 页；`slides.html?mode=presenter` 打开演讲者模式
 
-## ⚙️ 如何使用 (Usage)
+## 本地运行
 
-打开首页后点击「开始学习」，或直接访问 [演示稿](slides.html)。
-
-- **翻页**：`←` `→`、空格、鼠标滚轮、触屏左右滑动
-- **总览**：`Esc` 打开全局缩略图
-- **静态模式**：`B` 关闭动画，适合低性能设备或截图
-- **演讲者模式**：`P` 进入，同屏显示当前页、下一页、逐页讲稿与计时器，支持双屏观众同步
-- **深链**：`slides.html?slide=19` 直达第 19 页；`slides.html?mode=presenter` 以演讲模式打开
-
-每页都配了逐字讲稿，含时长、讲解目的与过渡语。全课计划约 67 分钟。
-
-## 💻 本地运行 (Local Setup)
-
-纯静态站点，不需要构建。任选一种方式：
+这是一个无需构建步骤的静态站点。克隆仓库后，在项目根目录运行：
 
 ```bash
-# Python
 python -m http.server 8000
-
-# Node
-npx serve .
 ```
 
-然后打开 `http://localhost:8000`。直接双击 `index.html` 也能看，但用本地服务器能避免个别浏览器的模块加载限制。
+然后访问 <http://localhost:8000/>。也可以直接打开 `index.html`；使用本地服务器通常能避免浏览器对本地文件加载的限制。页面使用内置的动画资源，在线字体不可用时会回退到系统字体。
 
-## 🌐 部署与贡献 (Deployment & Contribution)
+## 参与贡献
 
-**部署:** 仓库已配置 GitHub Pages，推送到 `main` 分支即自动更新线上站点。若需手动配置：进入仓库 **Settings → Pages**，Source 选 **Deploy from a branch**，Branch 选 `main`、目录选 `/ (root)`，保存。
+欢迎修正事实或错别字、改进讲解与数学推导、提出学习路径建议，或优化演示稿交互。提交前请查看[贡献指南](CONTRIBUTING.md)。技术内容修改请附上可信论文或官方规范等来源，演示稿修改请确认目录深链和翻页交互正常。
 
-**✨ 贡献指南:** 我们热烈欢迎任何形式的贡献！无论是修复错别字、优化代码结构、补充数学推导，还是提出新的课程主题，都非常欢迎。请参考 [CONTRIBUTING.md](CONTRIBUTING.md) 获取详细指南。
+## 项目结构
 
-站点结构：
-
-```
+```text
 .
-├── index.html          # 教学门户首页：课程介绍 + 46 页可点击目录
-├── slides.html         # 演示稿本体：46 页 + 逐页讲稿 + 演讲者模式
+├── index.html          # 课程门户、学习路径与 46 页目录
+├── slides.html         # 演示稿、逐页讲稿与演讲者模式
 ├── assets/
-│   └── motion.min.js   # 动画库（离线内置，不依赖 CDN）
-├── .nojekyll           # 让 GitHub Pages 原样处理文件
-├── README.md           # 项目主介绍
-└── CONTRIBUTING.md     # 贡献指南 (新增)
+│   └── motion.min.js   # 本地动画资源
+├── README.md
+├── CONTRIBUTING.md
+├── CHANGELOG.md
+└── LICENSE
 ```
 
-## 📜 许可 (License)
+## 许可与语言
 
-本课程内容可直接用于学习与内部技术分享。引用课程内容时请注明来源仓库。
+项目采用 [MIT License](LICENSE)。课程以中文讲解，主要论文和标准来源标注在相应内容中。
 
----
-*技术事实逐条核对一手论文与官方规范，包括 Vaswani 2017、RoFormer、InstructGPT、DPO、CoT、Self-Consistency、Chinchilla，以及 agentskills.io 与 MCP 规范。插图全部用内联 SVG/CSS 绘制，不使用生成式位图——结构图必须可核对。*
+**English:** A Chinese interactive course tracing the evolution from Transformers and LLMs to AI agents, Skills, and MCP. It includes 46 slides, speaker notes, mathematical walkthroughs, and practical application scenarios.
